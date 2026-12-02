@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    background-color: teal;
+    font-family: 'Times New Roman', Garamond, serif;
+}
+
+.nav-bar li {
+    display: inline-block;
+    background-color: green;
+    padding: 4px;
+    margin: 4px auto;
+}
+li a {
+    background-color: lime;
+    /* margin: auto; */
+}
+
+.nav-bar {
+    background-color: purple;
+    padding: 4px
+
+}
+
+h1, h2 {
+    margin: 12px auto;
+    text-align: center;
+}
+
+p.description {
+    margin: 0 40px;
+    text-align: center;
+}
